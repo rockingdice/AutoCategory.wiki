@@ -1,1 +1,1 @@
-Welcome to the AutoCategory wiki!
+Summary for the add-on. What is it? How to use?
