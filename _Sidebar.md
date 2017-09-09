@@ -1,4 +1,4 @@
-##Auto Category Wiki
+Auto Category Wiki
 ===============
 
 - [Home](https://github.com/rockingdice/AutoCategory/wiki) 
