@@ -1,6 +1,4 @@
-[[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
-
-Auto Category Wiki
+##Auto Category Wiki
 ===============
 
 - [Home](https://github.com/rockingdice/AutoCategory/wiki) 
