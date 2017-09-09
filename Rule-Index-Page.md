@@ -1,6 +1,5 @@
-# Rule Index List
 
-Quick Jump to:
+## Quick Jump to:
 > [type](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#specialized-item-type) 
 >
 > [sptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#specialized-item-type) 
