@@ -1,44 +1,44 @@
 
 ## Quick Jump to:
-> [type](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#specialized-item-type) 
+> [type](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-type) 
 >
-> [sptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#specialized-item-type) 
+> [sptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#specialized-item-type) 
 >
-> [equiptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#equip-type) 
+> [equiptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#equip-type) 
 >
-> [filtertype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#filter-type) 
+> [filtertype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#filter-type) 
 >
-> [traittype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#trait-type) 
+> [traittype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#trait-type) 
 >
-> [traitstring](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#trait-string) 
+> [traitstring](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#trait-string) 
 >
-> [boundtype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#bound-type) 
+> [boundtype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#bound-type) 
 >
-> [isnew](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#is-new-item) 
+> [isnew](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-new-item) 
 >
-> [isbound](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#is-bound-item) 
+> [isbound](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-bound-item) 
 >
-> [isstolen](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#is-stolen-item) 
+> [isstolen](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-stolen-item) 
 >
-> [isboptradeable](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#is-bop-and-tradeable-item) 
+> [isboptradeable](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-bop-and-tradeable-item) 
 >
-> [isinquickslot](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#is-assigned-in-quickslots) 
+> [isinquickslot](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-assigned-in-quickslots) 
 >
-> [level](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#item-level) 
+> [level](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-level) 
 >
-> [cp](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#item-champion-points-level-cp-level) 
+> [cp](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-champion-points-level-cp-level) 
 >
-> [set](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#set-name-string) 
+> [set](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#set-name-string) 
 >
-> [autoset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#auto-set) 
+> [autoset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#auto-set) 
 >
-> [keepresearch](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#keep-for-researching) 
+> [keepresearch](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#keep-for-researching) 
 >
-> [isequipping](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#betterui-is-equipping-item) 
+> [isequipping](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#betterui-is-equipping-item) 
 >
-> [setindex](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#iakonis-gear-changer-set-slot-index) 
+> [setindex](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-set-slot-index) 
 >
-> [inset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page/_edit#iakonis-gear-changer-is-in-set-slot)
+> [inset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-is-in-set-slot)
  
 Item Type
 ----
