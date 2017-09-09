@@ -7,7 +7,7 @@ Auto Category
 - [Rule Index List](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page)
 - [[About]] 
  
-### [API Reference](https://github.com/d3/d3/blob/master/API.md)
+### [API Reference](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page)
 * [type](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-type) 
 * [sptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#specialized-item-type) 
 * [equiptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#equip-type) 
