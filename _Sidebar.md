@@ -1,51 +1,33 @@
 [[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
 
-Data-Driven Documents
+Auto Category Wiki
 ===============
 
-- [[Home]]
-- [[Gallery]]
-- [Examples](https://bl.ocks.org/mbostock)
-- [[Tutorials]]
-- [[Plugins]]
-
-### Help
-- [Stack Overflow](https://stackoverflow.com/questions/tagged/d3.js)
-- [Slack](https://d3js.slack.com)
-- [Google Group](https://groups.google.com/group/d3-js)
-- [Gitter](https://gitter.im/d3/d3)
-
+- [[Home]] 
+- [Rule Index List](https://bl.ocks.org/mbostock)
+- [[About]] 
+ 
 ### [API Reference](https://github.com/d3/d3/blob/master/API.md)
-* [Arrays](https://github.com/d3/d3/blob/master/API.md#arrays-d3-array)
-* [Axes](https://github.com/d3/d3/blob/master/API.md#axes-d3-axis)
-* [Brushes](https://github.com/d3/d3/blob/master/API.md#brushes-d3-brush)
-* [Chords](https://github.com/d3/d3/blob/master/API.md#chords-d3-chord)
-* [Collections](https://github.com/d3/d3/blob/master/API.md#collections-d3-collection)
-* [Colors](https://github.com/d3/d3/blob/master/API.md#colors-d3-color)
-* [Delimiter-Separated Values](https://github.com/d3/d3/blob/master/API.md#delimiter-separated-values-d3-dsv)
-* [Dispatches](https://github.com/d3/d3/blob/master/API.md#dispatches-d3-dispatch)
-* [Dragging](https://github.com/d3/d3/blob/master/API.md#dragging-d3-drag)
-* [Easings](https://github.com/d3/d3/blob/master/API.md#easings-d3-ease)
-* [Forces](https://github.com/d3/d3/blob/master/API.md#forces-d3-force)
-* [Geographies](https://github.com/d3/d3/blob/master/API.md#geographies-d3-geo)
-* [Hierarchies](https://github.com/d3/d3/blob/master/API.md#hierarchies-d3-hierarchy)
-* [Interpolators](https://github.com/d3/d3/blob/master/API.md#interpolators-d3-interpolate)
-* [Number Formats](https://github.com/d3/d3/blob/master/API.md#number-formats-d3-format)
-* [Paths](https://github.com/d3/d3/blob/master/API.md#paths-d3-path)
-* [Polygons](https://github.com/d3/d3/blob/master/API.md#polygons-d3-polygon)
-* [Quadtrees](https://github.com/d3/d3/blob/master/API.md#quadtrees-d3-quadtree)
-* [Queues](https://github.com/d3/d3/blob/master/API.md#queues-d3-queue)
-* [Random Numbers](https://github.com/d3/d3/blob/master/API.md#random-numbers-d3-random)
-* [Requests](https://github.com/d3/d3/blob/master/API.md#requests-d3-request)
-* [Scales](https://github.com/d3/d3/blob/master/API.md#scales-d3-scale)
-* [Selections](https://github.com/d3/d3/blob/master/API.md#selections-d3-selection)
-* [Shapes](https://github.com/d3/d3/blob/master/API.md#shapes-d3-shape)
-* [Time Formats](https://github.com/d3/d3/blob/master/API.md#time-formats-d3-time-format)
-* [Time Intervals](https://github.com/d3/d3/blob/master/API.md#time-intervals-d3-time)
-* [Timers](https://github.com/d3/d3/blob/master/API.md#timers-d3-timer)
-* [Transitions](https://github.com/d3/d3/blob/master/API.md#transitions-d3-transition)
-* [Voronoi Diagrams](https://github.com/d3/d3/blob/master/API.md#voronoi-diagrams-d3-voronoi)
-* [Zooming](https://github.com/d3/d3/blob/master/API.md#zooming-d3-zoom)
+* [type](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-type) 
+* [sptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#specialized-item-type) 
+* [equiptype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#equip-type) 
+* [filtertype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#filter-type) 
+* [traittype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#trait-type) 
+* [traitstring](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#trait-string) 
+* [boundtype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#bound-type) 
+* [isnew](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-new-item) 
+* [isbound](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-bound-item) 
+* [isstolen](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-stolen-item) 
+* [isboptradeable](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-bop-and-tradeable-item) 
+* [isinquickslot](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-assigned-in-quickslots) 
+* [level](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-level) 
+* [cp](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-champion-points-level-cp-level) 
+* [set](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#set-name-string) 
+* [autoset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#auto-set) 
+* [keepresearch](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#keep-for-researching) 
+* [isequipping](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#betterui-is-equipping-item) 
+* [setindex](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-set-slot-index) 
+* [inset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-is-in-set-slot)
 
 ### Translations (Unofficial)
 - [中文手册 (v4)](https://github.com/tianxuzhang/d3.v4-API-Translation) [(v3)](https://github.com/d3/d3/wiki/API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
