@@ -3,8 +3,10 @@
 Auto Category Wiki
 ===============
 
-- [[Home]] 
-- [Rule Index List](https://bl.ocks.org/mbostock)
+- [Home](https://github.com/rockingdice/AutoCategory/wiki) 
+- [Custom Rule Example](https://github.com/rockingdice/AutoCategory/wiki/Custom-Rule-Example)
+- [Request More API](https://github.com/rockingdice/AutoCategory/wiki/Request-more-API)
+- [Rule Index List](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page)
 - [[About]] 
  
 ### [API Reference](https://github.com/d3/d3/blob/master/API.md)
@@ -28,13 +30,4 @@ Auto Category Wiki
 * [isequipping](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#betterui-is-equipping-item) 
 * [setindex](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-set-slot-index) 
 * [inset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-is-in-set-slot)
-
-### Translations (Unofficial)
-- [中文手册 (v4)](https://github.com/tianxuzhang/d3.v4-API-Translation) [(v3)](https://github.com/d3/d3/wiki/API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
-- [한국어](/zziuni/d3/wiki)
-- [日本語](/mbostock/d3/wiki/JP-Home)
-- [繁體中文](/mbostock/d3/wiki/TW-Home)
-- [Русский](/mbostock/d3/wiki/API-Reference-\(русскоязычная-версия\))
-- [Türkçe](/ahmetkurnaz/d3/wiki)
-- [Indonesian](/widiantonugroho/d3/wiki)
-- [Português](/jeanbauer/d3/wiki)
+ 
