@@ -1,2 +1,1 @@
-Request more API
-Email: wonderplay@outlook.com
+### You can request more API to : wonderplay@outlook.com
