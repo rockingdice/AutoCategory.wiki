@@ -2,6 +2,7 @@ Auto Category
 ===============
 
 - [Home](https://github.com/rockingdice/AutoCategory/wiki) 
+- [Become Veteran!](https://github.com/rockingdice/AutoCategory/wiki/Become-veteran!)
 - [Custom Rule Example](https://github.com/rockingdice/AutoCategory/wiki/Custom-Rule-Example)
 - [Request More API](https://github.com/rockingdice/AutoCategory/wiki/Request-more-API)
 - [Rule Index List](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page)
