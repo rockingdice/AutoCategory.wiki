@@ -15,3 +15,6 @@ It supports multiple inventory ui:
 ## BetterUI for Gamepad:
 
 ![](https://i.imgur.com/8rZxbrr.jpg)
+
+You can learn more how to customize your bags:
+[Become Veteran!](https://github.com/rockingdice/AutoCategory/wiki/Become-veteran!)
