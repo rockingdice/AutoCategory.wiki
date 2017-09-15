@@ -20,6 +20,7 @@ Auto Category
 * [isbound](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-bound-item) 
 * [isstolen](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-stolen-item) 
 * [isboptradeable](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-bop-and-tradeable-item) 
+* [iscrafted](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-crafted-item)
 * [isinquickslot](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-assigned-in-quickslots) 
 * [level](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-level) 
 * [cp](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-champion-points-level-cp-level) 
