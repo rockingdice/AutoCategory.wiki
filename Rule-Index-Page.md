@@ -2,8 +2,9 @@ Item Type
 ----
 
     type("arg1", ...)
-
 Match item by item type arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.03
 
 ___Available Value:___
 
@@ -79,6 +80,8 @@ Specialized Item Type
     sptype("arg1", ...)
 
 Match item by item specialized type arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.03
 
 ___Available Value:___
 
@@ -213,6 +216,8 @@ Equip Type
 
 Match item by equip type arg1, OR arg2, OR ...
 
+___Available Add-on Version:___	1.03
+
 ___Available Value:___
 
 * chest
@@ -240,6 +245,8 @@ Filter Type
     filtertype("arg1", ...)
 
 Match item by filter type arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.03
 
 ___Available Value:___
 
@@ -275,6 +282,8 @@ Trait Type
     traittype("arg1", ...)
 
 Match item by trait type arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.03
 
 ___Available Value:___
 
@@ -316,6 +325,8 @@ Trait String
 
 Match item by testing if the trait type contains string arg1, OR arg2, OR ...
 
+___Available Add-on Version:___	1.03
+
 ___Arguments are strings to be searched, case insensitive___
 
 
@@ -326,6 +337,8 @@ Bound Type
     boundtype("arg1", ...)
 
 Match item by bound type arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.03
 
 ___Available Value:___
 
@@ -344,6 +357,8 @@ Is New Item
 
 Match item if the item is new.
 
+___Available Add-on Version:___	1.03
+
 ___No Arguments___
 
 
@@ -355,6 +370,8 @@ isbound()
 ```
 
 Match item if the item is bound.
+
+___Available Add-on Version:___	1.03
 
 ___No Arguments___
 
@@ -368,6 +385,8 @@ isstolen()
 
 Match item if the item is stolen.
 
+___Available Add-on Version:___	1.03
+
 ___No Arguments___
 
 
@@ -379,6 +398,22 @@ isboptradeable()
 ```
 
 Match item if the item is Bind on pickup and tradeable.
+
+___Available Add-on Version:___	1.03
+
+___No Arguments___
+
+
+
+## Is Crafted Item
+
+```
+iscrafted()
+```
+
+Match item if the item is crafted.
+
+___Available Add-on Version:___	1.05
 
 ___No Arguments___
 
@@ -392,6 +427,8 @@ isinquickslot()
 
 Match item if the item is assigned in quick slots.
 
+___Available Add-on Version:___	1.03
+
 ___No Arguments___
 
 
@@ -403,6 +440,8 @@ level()
 ```
 
 Get Item's level for testing. Value range [1-50].
+
+___Available Add-on Version:___	1.03
 
 __No Arguments, need comparison expression with operator <, ==(Equal), ~=(Not Equal) or > and with a valid number__
 
@@ -416,6 +455,8 @@ cp()
 
 Get Item's CP level for testing. Value range [1-160].
 
+___Available Add-on Version:___	1.03
+
 ___No Arguments, need comparison expression with operator <, ==(Equal), ~=(Not Equal) or > and with a valid number___
 
 
@@ -427,6 +468,8 @@ set("arg1", "arg2", ...)
 ```
 
 Match item by testing if it's set gear and its set name contains string arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.03
 
 __Arguments are strings to be searched, case insensitive__
 
@@ -440,6 +483,8 @@ autoset()
 
 Auto generate set categories for each set gear.
 
+___Available Add-on Version:___	1.03
+
 __No Arguments, will make more than one category__
 
 
@@ -451,6 +496,8 @@ keepresearch()
 ```
 
 Match item if the item is researchable. Only the quality and level is the lowest item will be matched.
+
+___Available Add-on Version:___	1.03
 
 __No Arguments__
 
@@ -468,6 +515,8 @@ isequipping()
 
 Match item if the item is equipping currently.
 
+___Available Add-on Version:___	1.03
+
 __No Arguments, ONLY work in GamePad mode with BetterUI add-on__
 
 
@@ -479,6 +528,8 @@ setindex("arg1", ...)
 ```
 
 Match item if the item is in set slot which index is arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.03
 
 ___Available Value:___
 
@@ -503,5 +554,8 @@ inset()
 
 Match item if the item is included in any set slot.
 
+___Available Add-on Version:___	1.03
+
 __No Arguments__
+
 ***
