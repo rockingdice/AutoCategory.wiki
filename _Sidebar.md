@@ -30,4 +30,4 @@ Auto Category
 * [isequipping](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#betterui-is-equipping-item) 
 * [setindex](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-set-slot-index) 
 * [inset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-is-in-set-slot)
- 
+* [ismarked](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#fco-item-saver-ismarked)
