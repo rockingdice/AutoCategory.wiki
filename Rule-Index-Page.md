@@ -558,4 +558,43 @@ ___Available Add-on Version:___	1.03
 
 __No Arguments__
 
+
+
+## (FCO Item Saver) IsMarked
+
+```
+ismarked("arg1", ...)
+```
+
+Match item if the item is marked as arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.09
+
+___Available Value:___
+
+* gear_1
+* gear_2  
+* gear_3
+* gear_4
+* gear_5
+* sell
+* lock
+* research
+* deconstruction
+* improvement
+* sell_at_guildstore
+* intricate
+* dynamic_1
+* dynamic_2
+* dynamic_3
+* dynamic_4
+* dynamic_5
+* dynamic_6
+* dynamic_7
+* dynamic_8
+* dynamic_9
+* dynamic_10
+
+## 
+
 ***
