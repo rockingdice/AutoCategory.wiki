@@ -1,6 +1,6 @@
 ### You can request more examples to wonderplay@outlook.com
 
-## Example 1 - Match multiply conditions
+## Example 1 - Match multiple conditions
 
 Items matched by:
 1. Set is Necropotency
