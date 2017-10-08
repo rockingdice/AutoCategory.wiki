@@ -503,6 +503,53 @@ __No Arguments__
 
 
 
+## Armor Type
+
+```
+armortype("arg1", ...)
+```
+
+Match item by armor type arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.10
+
+___Available Value:___
+
+* heavy
+* light
+* medium
+* none
+
+
+
+## Weapon Type
+
+```
+weapontype("arg1", ...)
+```
+
+Match item by weapon type arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.10
+
+___Available Value:___
+
+* axe
+* bow
+* dagger
+* fire_staff
+* frost_staff
+* hammer
+* healing_staff
+* lightning_staff
+* none
+* rune
+* shield
+* sword
+* two_handed_axe
+* two_handed_hammer
+* two_handed_sword
+
 
 
 # Add-on Support:
