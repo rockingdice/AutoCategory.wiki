@@ -27,6 +27,8 @@ Auto Category
 * [set](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#set-name-string) 
 * [autoset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#auto-set) 
 * [keepresearch](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#keep-for-researching) 
+* [armortype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#armor-type) 
+* [weapontype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#weapon-type) 
 * [isequipping](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#betterui-is-equipping-item) 
 * [setindex](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-set-slot-index) 
 * [inset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-is-in-set-slot)
