@@ -443,7 +443,7 @@ Get Item's level for testing. Value range [1-50].
 
 ___Available Add-on Version:___	1.03
 
-__No Arguments, need comparison expression with operator <, ==(Equal), ~=(Not Equal) or > and with a valid number__
+__No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(Not Equal), > or >=  and with a valid number__
 
 
 
@@ -457,7 +457,7 @@ Get Item's CP level for testing. Value range [1-160].
 
 ___Available Add-on Version:___	1.03
 
-___No Arguments, need comparison expression with operator <, ==(Equal), ~=(Not Equal) or > and with a valid number___
+__No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(Not Equal), > or >=  and with a valid number__
 
 
 
@@ -550,6 +550,30 @@ ___Available Value:___
 * two_handed_hammer
 * two_handed_sword
 
+
+## Sell Price
+
+```
+sellprice()
+```
+
+Get item's sell price.
+
+___Available Add-on Version:___	1.11
+
+__No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(Not Equal), > or >=  and with a valid number__
+
+## Is Learnable
+
+```
+islearnable()
+```
+
+Match item if the item is unknown by current character. This item can be a recipe or a motif book.
+
+___Available Add-on Version:___	1.11
+
+___No Arguments___
 
 
 # Add-on Support:
