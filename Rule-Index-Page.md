@@ -576,6 +576,33 @@ ___Available Add-on Version:___	1.11
 ___No Arguments___
 
 
+
+## Quality
+
+```
+quality("arg1", ...)
+```
+
+Match item by quality arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.12
+
+___Available Value:___
+
+* trash
+* normal
+* magic
+* arcane
+* artifact
+* legendary
+* grey
+* white
+* green
+* blue
+* purple
+* gold
+
+
 # Add-on Support:
 
 ## (BetterUI) Is Equipping Item
