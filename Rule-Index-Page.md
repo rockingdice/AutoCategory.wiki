@@ -602,6 +602,24 @@ ___Available Value:___
 * purple
 * gold
 
+## Get Quality
+
+```
+getquality()
+```
+
+Get item's quality value.
+
+___Available Add-on Version:___	1.13
+
+___No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(Not Equal), > or >=  and with a valid number in range [0, 5]:___
+
+* trash = 0
+* normal = 1
+* magic = 2
+* arcane = 3
+* artifact = 4
+* legendary = 5
 
 # Add-on Support:
 
