@@ -32,6 +32,7 @@ Auto Category
 * [sellprice](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#sell-price)
 * [islearnable](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-learnable)
 * [quality](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#quality)
+* [getquality](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#get-quality)
 * [isequipping](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#betterui-is-equipping-item) 
 * [setindex](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-set-slot-index) 
 * [inset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#iakonis-gear-changer-is-in-set-slot)
