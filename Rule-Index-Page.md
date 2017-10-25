@@ -443,7 +443,7 @@ Get Item's level for testing. Value range [1-50].
 
 ___Available Add-on Version:___	1.03
 
-__No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(Not Equal), > or >=  and with a valid number__
+__No Arguments, can be used in expression__
 
 
 
@@ -457,7 +457,7 @@ Get Item's CP level for testing. Value range [1-160].
 
 ___Available Add-on Version:___	1.03
 
-__No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(Not Equal), > or >=  and with a valid number__
+__No Arguments, can be used in expression__
 
 
 
@@ -561,7 +561,19 @@ Get item's sell price.
 
 ___Available Add-on Version:___	1.11
 
-__No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(Not Equal), > or >=  and with a valid number__
+__No Arguments, can be used in expression__
+
+## Stack Size
+
+```
+stacksize()
+```
+
+Get item's stack size.
+
+___Available Add-on Version:___	1.15
+
+__No Arguments, can be used in expression__
 
 ## Is Learnable
 
@@ -575,7 +587,29 @@ ___Available Add-on Version:___	1.11
 
 ___No Arguments___
 
+## Is Equipping Item
 
+```
+isequipping()
+```
+
+Match item if the item is equipping currently.
+
+___Available Add-on Version:___	1.03
+
+__No Arguments__
+
+## Is In Bank
+
+```
+isinbank()
+```
+
+Match item if the item is in the bank.
+
+___Available Add-on Version:___	1.15
+
+___No Arguments___
 
 ## Quality
 
@@ -622,19 +656,6 @@ ___No Arguments, need comparison expression with operator <, <=, ==(Equal), ~=(N
 * legendary = 5
 
 # Add-on Support:
-
-## (BetterUI) Is Equipping Item
-
-```
-isequipping()
-```
-
-Match item if the item is equipping currently.
-
-___Available Add-on Version:___	1.03
-
-__No Arguments, ONLY work in GamePad mode with BetterUI add-on__
-
 
 
 ## (Iakoni's Gear Changer) Set Slot Index
@@ -710,6 +731,46 @@ ___Available Value:___
 * dynamic_8
 * dynamic_9
 * dynamic_10
+
+## (Alpha Gear) Alpha Gear Set Index
+
+```
+alphagear("arg1", ...)
+```
+
+Match item if the item is in set which index is arg1, OR arg2, OR ...
+
+___Available Add-on Version:___	1.15
+
+___Available Value:[1-16], will make more than one category if there are multiple arguments___
+
+## (Tamriel Trade Centre) Market Price
+
+```
+getpricettc()
+getpricettc("arg")
+```
+
+Get the price from TTC for testing. If no argument is presented, default is "suggested".
+
+___Available Add-on Version:___	1.15
+
+___Available Value:___
+* "average" : if there's an average price, return it, or return 0.
+* "suggested" : if there's a suggested price, return it, or return 0.
+* "both" : if there's a suggested price, return it, or if there's an average price, return it, or return 0.
+
+## (Master Merchant) Market Price
+
+```
+getpricemm()
+```
+
+Get the price from MM for testing. If there's no price data, return 0.
+
+___Available Add-on Version:___	1.15
+
+__No Arguments__
 
 ## 
 
