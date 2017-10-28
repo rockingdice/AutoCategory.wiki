@@ -502,6 +502,19 @@ ___Available Add-on Version:___	1.16
 __No Arguments__
 
 
+
+## Is Monster Set
+
+```
+ismonsterset()
+```
+
+Match item if it is from a monster set.
+
+___Available Add-on Version:___	1.16
+
+__No Arguments__
+
 ## Keep for Researching
 
 ```
