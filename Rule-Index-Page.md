@@ -489,6 +489,19 @@ __No Arguments, will make more than one category__
 
 
 
+## Is Set
+
+```
+isset()
+```
+
+Match item if it has a set.
+
+___Available Add-on Version:___	1.16
+
+__No Arguments__
+
+
 ## Keep for Researching
 
 ```
