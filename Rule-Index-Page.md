@@ -521,7 +521,7 @@ __No Arguments__
 keepresearch()
 ```
 
-Match item if the item is researchable. Only the quality and level is the lowest item will be matched.
+Match item if the item is researchable. 
 
 ___Available Add-on Version:___	1.03
 
