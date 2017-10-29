@@ -26,6 +26,8 @@ Auto Category
 * [cp](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#item-champion-points-level-cp-level) 
 * [set](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#set-name-string) 
 * [autoset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#auto-set) 
+* [isset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-set)
+* [ismonsterset](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#is-monster-set)
 * [keepresearch](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#keep-for-researching) 
 * [armortype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#armor-type) 
 * [weapontype](https://github.com/rockingdice/AutoCategory/wiki/Rule-Index-Page#weapon-type) 
